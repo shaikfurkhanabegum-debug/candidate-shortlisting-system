@@ -1,0 +1,205 @@
+/* =====================================================
+   CANDIDATE SHORTLISTING SYSTEM - PROFESSIONAL THEME
+   Purple HR Portal Design
+===================================================== */
+
+/* ====== GLOBAL RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== BODY ====== */
+body {
+    background: linear-gradient(135deg, #f3e8ff, #ffffff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* ====== HEADINGS ====== */
+h1, h2, h3, h4 {
+    color: #4b0082;
+    font-weight: 600;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+    background-color: #4b0082 !important;
+    padding: 12px 20px;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: white !important;
+}
+
+.navbar .btn {
+    border-radius: 20px;
+}
+
+/* ====== CONTAINER ====== */
+.container {
+    margin-top: 40px;
+}
+
+/* ====== CARDS ====== */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-header {
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 15px;
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+    border-radius: 25px;
+    padding: 8px 18px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #6a0dad;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #4b0082;
+}
+
+/* Success Button */
+.btn-success {
+    background-color: #7b2cbf;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #5a189a;
+}
+
+/* Dark Button */
+.btn-dark {
+    background-color: #3c096c;
+    border: none;
+}
+
+.btn-dark:hover {
+    background-color: #240046;
+}
+
+/* Light Button */
+.btn-light {
+    border-radius: 20px;
+}
+
+/* ====== TABLES ====== */
+.table {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #6a0dad;
+    color: white;
+    text-align: center;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f3e8ff;
+}
+
+/* ====== FORMS ====== */
+form {
+    margin-top: 15px;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #d8b4fe;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #6a0dad;
+    box-shadow: 0 0 8px rgba(106, 13, 173, 0.4);
+}
+
+/* ====== BADGES ====== */
+.badge {
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 20px;
+}
+
+.badge.bg-success {
+    background-color: #6a0dad !important;
+}
+
+.badge.bg-danger {
+    background-color: #9d4edd !important;
+}
+
+/* ====== HOME PAGE CENTER ====== */
+.text-center {
+    padding-top: 60px;
+}
+
+.text-center h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.text-center p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* ====== LOGIN & REGISTER BOX STYLE ====== */
+.auth-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+
+    .container {
+        margin-top: 20px;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+}
+
+/* ====== SMOOTH ANIMATIONS ====== */
+.card, .btn, .form-control, .table {
+    transition: all 0.3s ease-in-out;
+}
